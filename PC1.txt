@@ -1,1 +1,5 @@
 Hola, este es mi PC1 y soy MGEA
+
+Vamos mejorando. Esto es para el segundo Commit
+
+Creo que voy entendiendo como funciona esto...
